@@ -5,12 +5,12 @@ const GAMES_JSON_URL =
   "https://raw.githubusercontent.com/masterworldbet/pg-game-menu/main/games.json";
 
 const IMAGE_BASE =
-  "https://raw.githubusercontent.com/masterworldbet/pg-game-menu/main/images/";
+  "https://kingtoppro1.com/register?f=OXYxMWEwMDM=";
 
 const FALLBACK_GAMES = Array.from({ length: 170 }, (_, i) => ({
   id: i + 1,
   image: `game-${String(i + 1).padStart(3, "0")}.webp`,
-  url: "https://masterworldbet.com/games/slot",
+  url: "https://kingtoppro1.com/register?f=OXYxMWEwMDM=",
   tags: [],
 }));
 
@@ -181,7 +181,7 @@ function getGameUrl(game) {
     return game.url;
   }
 
-  return "https://masterworldbet.com/games/slot";
+  return "https://kingtoppro1.com/register?f=OXYxMWEwMDM=";
 }
 
 function createBubble(game) {
