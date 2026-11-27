@@ -5,7 +5,7 @@ const GAMES_JSON_URL =
   "https://raw.githubusercontent.com/masterworldbet/pg-game-menu/main/games.json";
 
 const IMAGE_BASE =
-  "https://github.com/masterworldbet/pg-game-menu/tree/main/images?utm_source=chatgpt.com";
+  "https://raw.githubusercontent.com/masterworldbet/pg-game-menu/main/images/";
 
 const FALLBACK_GAMES = Array.from({ length: 170 }, (_, i) => ({
   id: i + 1,
